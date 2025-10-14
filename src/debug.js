@@ -9,8 +9,12 @@ const brokenLoop = (start, end) => {
 const brokenNested = () => {
   let result = '';
   for (let i = 0; i < 2; i++) {
-    for (let i = 0; i < 10; i++) {
-      result += `-${i}${i}`;
+    for (let t = 0; t < 10; t++) {
+      if (t = 10) {
+        t = 0
+      } else {
+        result += `-${i}${t}`;
+      }
     }
   }
   return result.slice(1);
