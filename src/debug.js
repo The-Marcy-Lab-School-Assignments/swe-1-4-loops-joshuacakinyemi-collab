@@ -1,23 +1,21 @@
 const brokenLoop = (start, end) => {
   let result = '';
-  for (let i = start; i < end; i += 2) {
-    result += i;
+  for (let i = start; i <= end; i += 1) {
+    result += `${i}`;
   }
-  return result;
+  console.log(result)
+  return result
 };
 
 const brokenNested = () => {
   let result = '';
   for (let i = 0; i < 2; i++) {
     for (let t = 0; t < 10; t++) {
-      if (t = 10) {
-        t = 0
-      } else {
-        result += `-${i}${t}`;
-      }
+      result += `-${i}${t}`;
     }
   }
-  return result.slice(1);
+  console.log(result.slice(1));
+  return result.slice(1)
 };
 
 module.exports = {

@@ -1,36 +1,36 @@
 const loop0UpTo10 = () => {
-  for (i = -1; i < 9; i++) {
+  for (i = 0; i < 10; i += 1) {
     console.log(i)
   }
 };
 
 const loop5to10 = () => {
-  for (i = 4; i < 10; i++) {
+  for (i = 5; i <= 10; i += 1) {
     console.log(i)
   }
 };
 
 // you do NOT need an if check
 const loopEvenNumbersUpTo10 = () => {
-  for (i = -2; i < 8; i + 2) {
+  for (i = 0; i < 10; i += 2) {
     console.log(i)
   }
 };
 
 const countdown5to0 = () => {
-  for (i = 6; i > 0; --i) {
+  for (i = 5; i >= 0; i -= 1) {
     console.log(i)
   }
 };
 
 const loopUpToNum = (num) => {
-  for (i = -1; i < num - 1; i++) {
+  for (i = 0; i < num; i += 1) {
     console.log(i)
   }
 };
 
-const fizzbuzz = (five, three, both) => {
-  for (i = 0; i < 100; i++) {
+const fizzbuzz = () => {
+  for (let i = 1; i <= 100; i += 1) {
     if (i % 3 === 0 && i % 5 === 0) {
       console.log('fizzbuzz')
     } else if (i % 3 === 0) {
@@ -38,7 +38,7 @@ const fizzbuzz = (five, three, both) => {
     } else if (i % 5 === 0) {
       console.log('buzz')
     } else {
-      console.log('error')
+      console.log(i)
     }
   }
 };
